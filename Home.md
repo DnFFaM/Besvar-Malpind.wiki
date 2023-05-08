@@ -9,5 +9,5 @@
 ***
 3. ## **[OOP](https://github.com/DnFFaM/Besvar-Malpind/wiki/3.Objektorienteret-Programmering)**
 ***
-4. ## **[Console-Application](https://github.com/DnFFaM/Libary-SQL/wiki/Console-Application)**
+4. ## **[StudieTeknik](https://github.com/DnFFaM/Besvar-Malpind/wiki/4.Studieteknik)**
 ***
