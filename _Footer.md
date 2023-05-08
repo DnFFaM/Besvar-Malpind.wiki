@@ -1,1 +1,1 @@
-[Back To Main Site](https://github.com/DnFFaM/Besvar-Malpind)
+[Back To Main Site](https://github.com/DnFFaM/Besvar-Malpind/wiki)
