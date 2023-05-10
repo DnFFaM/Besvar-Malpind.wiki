@@ -11,3 +11,7 @@
 ***
 4. ## **[StudieTeknik](https://github.com/DnFFaM/Besvar-Malpind/wiki/4.Studieteknik)**
 ***
+5. ## **[Netværk](https://github.com/DnFFaM/Besvar-Malpind/wiki/5.Netv%C3%A6rk)**
+***
+6. ## **[Clientsideprogrammering](https://github.com/DnFFaM/Besvar-Malpind/wiki/6.Clientsideprogrammering)**
+***
