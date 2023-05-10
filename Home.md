@@ -15,3 +15,5 @@
 ***
 6. ## **[Clientsideprogrammering](https://github.com/DnFFaM/Besvar-Malpind/wiki/6.Clientsideprogrammering)**
 ***
+7. ## **[Computerteknologi](https://github.com/DnFFaM/Besvar-Malpind/wiki/7.Computerteknologi)**
+***
